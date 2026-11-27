@@ -15,7 +15,6 @@ public class Anagrams {
             char ch = A.charAt(i);
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
-
         for (int i = 0; i < B.length(); i++) {
             char ch = B.charAt(i);
 
